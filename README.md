@@ -46,6 +46,8 @@ TODO Python
 
 Os testes devem falhar até que cada contrato seja implementado. Não altere `.github/`, `tests/` ou `Makefile` para contornar a validação.
 
+O teste cumulativo da etapa 01 aceita o resumo original `LT-101: 42.5` e sua evolução `LT-101: 42.5 %`. A etapa 02 continua verificando exatamente as unidades informadas para nível e pressão.
+
 Ao concluir a etapa 02, execute `make evidencia`. O comando valida o código, mede os programas, solicita as sete respostas consolidadas da prática e gera o arquivo que deve ser revisado e submetido no Classroom.
 
 ## Estrutura
